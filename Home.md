@@ -30,7 +30,7 @@ ___________________________________________________________
 7)  specific task actuator
 8)  battery
 9)  charge manager
-10) [microcontroller](https://github.com/lcrestini/yarp/wiki/Arduino)
+10) [microcontroller](https://github.com/lcrestini/yarp/wiki/Microcontroller)
 11) [microprocessor](https://github.com/lcrestini/yarp/wiki/Microprocessors)
 12) radio controller
 
