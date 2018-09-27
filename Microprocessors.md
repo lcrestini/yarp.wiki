@@ -1,4 +1,4 @@
-# Microprocessor
+# Microprocessors
 
 1) [Raspberry pi](https://www.raspberrypi.org/)
 
