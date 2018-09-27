@@ -32,7 +32,7 @@ ___________________________________________________________
 9)  charge manager
 10) [microcontroller](https://github.com/lcrestini/yarp/wiki/Microcontroller)
 11) [microprocessor](https://github.com/lcrestini/yarp/wiki/Microprocessors)
-12) radio controller
+12) [radio controller](https://github.com/lcrestini/yarp/wiki/RC)
 
 
 ### Installation:
