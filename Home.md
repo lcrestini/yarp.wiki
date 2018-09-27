@@ -20,7 +20,7 @@ ___________________________________________________________
 
 ### Hardware List:
 
-0)  rover platform
+0)  [rover platform](https://github.com/lcrestini/yarp/wiki/RoverPlatform)
 1)  motor
 3)  encoders
 3)  motor driver
