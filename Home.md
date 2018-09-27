@@ -48,7 +48,7 @@ ___________________________________________________________
 - [x] create github_______________ 27th September 2018
 - [ ] [design the architecture](https://github.com/lcrestini/yarp/wiki/Architecture)
 - [ ] [dev environment](https://github.com/lcrestini/yarp/wiki/devenv)
-- [ ] ROS
+- [ ] [ROS](https://github.com/lcrestini/yarp/wiki/ROS)
 - [ ] motor
 - [ ] proximity sensors
 - [ ] obstacle avoidance
