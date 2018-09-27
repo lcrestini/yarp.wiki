@@ -1,3 +1,5 @@
+![1](https://yarp.github.com/images/hardware/dagurover5.jpg)
+
 # Rover Platform
 
 There will be at least 2 Rover platform.
