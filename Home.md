@@ -21,8 +21,8 @@ ___________________________________________________________
 ### Hardware List:
 
 0)  [rover platform](https://github.com/lcrestini/yarp/wiki/RoverPlatform)
-1)  motor
-3)  encoders
+1)  [motor](https://www.pololu.com/file/0J467/Rover%205.pdf)
+3)  [encoders](https://www.pololu.com/file/0J467/Rover%205.pdf)
 3)  motor driver
 4)  proximity sensors
 5)  lidar
