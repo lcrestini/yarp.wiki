@@ -3,7 +3,7 @@ Welcome to the yarp wiki!
 # Yarp 
 ### Yet another ROS rover project
 
-# Yarp is an open-source project aimed to design a: 
+#### Yarp is an open-source project aimed to design a: 
 - simple
 - documented
 - scalable
@@ -14,7 +14,7 @@ Welcome to the yarp wiki!
 - useful to the community
 - able to be used in real application
 
-# Rover
+### Rover
 
 ___________________________________________________________
 
@@ -37,13 +37,10 @@ ___________________________________________________________
 
 ### Installation:
 
-Arduino
-Raspberry pi
-ROS
-Software
-
-### Credits
-Yarp is an open source project.
+* Arduino
+* Raspberry pi
+* ROS
+* Software
 
 
 # TODO
