@@ -50,7 +50,7 @@ Yarp is an open source project.
 
 - [x] create github_______________ 27th September 2018
 - [ ] design the architecture 
-- [ ] dev environment
+- [ ] [dev environment](https://github.com/lcrestini/yarp/wiki/Architecture)
 - [ ] ROS
 - [ ] motor
 - [ ] proximity sensors
