@@ -7,7 +7,8 @@ the first platform will be the low cost prototiping platform
 
 - Dogu rover 5 platform with 4 motors and 4 encoders.
 
-![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
+![Image of Yarp](https://yarp.github.com/images/hardware/dagu rover 5.jpg
+![Image of Yarp](https://yarp.github.com/images/hardware/dagu rover 5_2.jpg
 
 ### Second Platform
 the second platform will be a more task specific custom platform
