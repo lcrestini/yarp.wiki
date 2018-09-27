@@ -23,7 +23,7 @@ ___________________________________________________________
 0)  [rover platform](https://github.com/lcrestini/yarp/wiki/RoverPlatform)
 1)  [motor](https://www.pololu.com/file/0J467/Rover%205.pdf)
 3)  [encoders](https://www.pololu.com/file/0J467/Rover%205.pdf)
-3)  motor driver
+3)  [motor driver](https://github.com/lcrestini/yarp/wiki/MotorDriver)
 4)  proximity sensors
 5)  lidar
 6)  camera
