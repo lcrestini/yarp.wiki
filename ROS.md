@@ -4,7 +4,7 @@
 - ## [ROS rationals]
 - ## [ROS installation]
 
-   ### [Ubuntu install of ROS Kinetic](http://www.wiki.ros.org/kinetic/Installation/Ubuntu)
+   ### [Ubuntu install of ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
    ### Catkin
    $ mkdir -p ~/catkin_ws/src
