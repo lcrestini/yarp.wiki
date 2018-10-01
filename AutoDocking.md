@@ -1,7 +1,9 @@
+# Auto Docking
 
+The auto docking project will encapsulate the charge battery monitor and the battery itself.
+as this step it is far to be addressed in this pages there is a link to a [ROS solution about Auto Docking](http://wiki.ros.org/kobuki/Tutorials/Automatic%20Docking), but the hardware details will be analyzed later on.
 
-
-The auto docking will be one of the last step of the project, find below an idea of what will be the related hardware
+Find below an idea of what will be the related hardware
 
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/docking.jpeg)
 
