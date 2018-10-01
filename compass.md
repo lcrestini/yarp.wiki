@@ -2,6 +2,7 @@
 
 [Compass](https://www.meccanismocomplesso.org/arduino-magnetic-magnetic-magnetometer-hmc5883l/)
 
+[Arduino](https://github.com/joshvillbrandt/mecanumbot-ros-pkg/blob/master/arduino/libraries/I2C/examples/HMC5883L/HMC5883L.pde)
 
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/HMC_5883l_1.jpg) 
 ![2](https://github.com/lcrestini/yarp/blob/master/images/hardware/HMC_5883l_2.jpg)
