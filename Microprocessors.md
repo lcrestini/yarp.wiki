@@ -6,6 +6,6 @@
 
 2) [Jetson](https://en.wikipedia.org/wiki/Nvidia_Jetson)
 
-![2](https://github.com/lcrestini/yarp/blob/master/images/hardware/JetsonXavier.jpg)
+![2](https://github.com/lcrestini/yarp/blob/master/images/hardware/JetsonXavier.jpeg)
 
 
