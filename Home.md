@@ -33,6 +33,7 @@ ___________________________________________________________
 10) [microcontroller](https://github.com/lcrestini/yarp/wiki/Microcontroller)
 11) [microprocessor](https://github.com/lcrestini/yarp/wiki/Microprocessors)
 12) [radio controller](https://github.com/lcrestini/yarp/wiki/RC)
+13) [compass](https://github.com/lcrestini/yarp/wiki/compass)
 13) specific task actuator
 
 
