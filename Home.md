@@ -27,13 +27,13 @@ ___________________________________________________________
 4)  [proximity sensors](https://github.com/lcrestini/yarp/wiki/ProximitySensors)
 5)  [lidar](https://github.com/lcrestini/yarp/wiki/LIDAR)
 6)  [camera](https://github.com/lcrestini/yarp/wiki/cameras)
-7)  specific task actuator
+7)  [GPS](https://github.com/lcrestini/yarp/wiki/GPS)
 8)  [battery](https://github.com/lcrestini/yarp/wiki/AutoDocking)
 9)  [charge manager](https://github.com/lcrestini/yarp/wiki/AutoDocking)
 10) [microcontroller](https://github.com/lcrestini/yarp/wiki/Microcontroller)
 11) [microprocessor](https://github.com/lcrestini/yarp/wiki/Microprocessors)
 12) [radio controller](https://github.com/lcrestini/yarp/wiki/RC)
-13) [GPS](https://github.com/lcrestini/yarp/wiki/GPS)
+13) specific task actuator
 
 
 
