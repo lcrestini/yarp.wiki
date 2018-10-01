@@ -25,7 +25,7 @@ ___________________________________________________________
 3)  [encoders](https://www.pololu.com/file/0J467/Rover%205.pdf)
 3)  [motor driver](https://github.com/lcrestini/yarp/wiki/MotorDriver)
 4)  [proximity sensors](https://github.com/lcrestini/yarp/wiki/ProximitySensors)
-5)  [lidar](https://github.com/lcrestini/yarp/yarp/wiki/LIDAR)
+5)  [lidar](https://github.com/lcrestini/yarp/wiki/LIDAR)
 6)  [camera](https://github.com/lcrestini/yarp/wiki/cameras)
 7)  specific task actuator
 8)  battery
