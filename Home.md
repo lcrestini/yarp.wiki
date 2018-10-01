@@ -28,8 +28,8 @@ ___________________________________________________________
 5)  [lidar](https://github.com/lcrestini/yarp/wiki/LIDAR)
 6)  [camera](https://github.com/lcrestini/yarp/wiki/cameras)
 7)  specific task actuator
-8)  battery
-9)  charge manager
+8)  [battery](https://github.com/lcrestini/yarp/wiki/AutoDocking)
+9)  [charge manager](https://github.com/lcrestini/yarp/wiki/AutoDocking)
 10) [microcontroller](https://github.com/lcrestini/yarp/wiki/Microcontroller)
 11) [microprocessor](https://github.com/lcrestini/yarp/wiki/Microprocessors)
 12) [radio controller](https://github.com/lcrestini/yarp/wiki/RC)
