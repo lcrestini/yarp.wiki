@@ -3,7 +3,9 @@
 
 [ROS nmea navsat driver](http://wiki.ros.org/nmea_navsat_driver)
 
-[Adafruit](https://learn.adafruit.com/adafruit-ultimate-gps/downloads)
+[Adafruit 1](https://learn.adafruit.com/adafruit-ultimate-gps/downloads)
+
+[Adafruit 2](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-on-the-raspberry-pi.pdf)
 
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/GPS_v3.jpg)
 
