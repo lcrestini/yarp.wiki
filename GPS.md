@@ -3,6 +3,9 @@
 
 [ROS nmea navsat driver](http://wiki.ros.org/nmea_navsat_driver)
 
+![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/GPS_v3.jpg)
+
+![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/GPS_v3_Cable.jpg)
 
 ## Specifications
 
