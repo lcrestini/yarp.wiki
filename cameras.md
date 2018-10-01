@@ -14,3 +14,4 @@ The pi Camera will be attached to the Raspberry pi 3 and the related control nod
 
 [resources](https://github.com/UbiquityRobotics/)
 
+[enebling pi camera v2 under ubuntu mate](https://larrylisky.com/2016/11/24/enabling-raspberry-pi-camera-v2-under-ubuntu-mate/)
