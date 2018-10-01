@@ -10,7 +10,7 @@ the first camera will be the [Rpi v2.1 Noir](https://docs-emea.rs-online.com/web
 The pi Camera will be attached to the Raspberry pi 3 and the related control node and installation procedure will be as follow
 
 
-# Usefoul Links
+# Useful Links
 
 [resources](https://github.com/UbiquityRobotics/)
 
