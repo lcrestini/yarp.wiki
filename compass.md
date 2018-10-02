@@ -1,4 +1,4 @@
-# Compass
+# Compass HMC5883L
 
 [Compass](https://www.meccanismocomplesso.org/arduino-magnetic-magnetic-magnetometer-hmc5883l/)
 
