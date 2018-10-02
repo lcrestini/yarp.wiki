@@ -1,4 +1,4 @@
-# GPS
+# GPS Ultimate gps v3
 
 
 [ROS nmea navsat driver](http://wiki.ros.org/nmea_navsat_driver)
