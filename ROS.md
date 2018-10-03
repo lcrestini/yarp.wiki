@@ -61,7 +61,14 @@ echo 'source ~/catkin_workspace/devel/setup.bash' >> ~/.bashrc
 
 export | grep ROS
 
+### Enable SSH access and PI camera
 
+sudo raspi-config
+
+### Install editor
+
+sudo apt-get install vim
+sudo hostname rpi
 
 - [ROS configuration]
 
