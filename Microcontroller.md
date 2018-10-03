@@ -10,7 +10,7 @@
 
 ## Arduino Software
 
-To realize a ROS node starting from your sketch in Arduino, you need to install the [rosserial](http://wiki.ros.org/rosserial_arduino) library.
+To realize a ROS node starting from your sketch in Arduino, you need to install the [rosserial](http://wiki.ros.org/rosserial_arduino) library in your Arduino IDE.
 1) go to the sketch menu of your Arduino IDE
-2) go to Include Library menu --> manage libraries
+2) go to include library menu --> manage libraries
 3) filter for rosserial and install it.
