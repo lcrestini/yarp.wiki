@@ -46,8 +46,8 @@ ___________________________________________________________
 # TODO
 
 - [x] [create github](https://github.com/lcrestini/yarp)_______________ 27th September 2018
-- [x] [design the architecture](https://github.com/lcrestini/yarp/wiki/Architecture)_____ 23rd October 2018
-- [ ] [dev environment](https://github.com/lcrestini/yarp/wiki/devenv)
+- [x] [design the architecture](https://github.com/lcrestini/yarp/wiki/Architecture)_____ 29th September 2018
+- [x] [dev environment](https://github.com/lcrestini/yarp/wiki/devenv)____________ 3rd October____  2018
 - [ ] [ROS](https://github.com/lcrestini/yarp/wiki/ROS)
 - [ ] motor
 - [ ] proximity sensors
