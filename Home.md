@@ -30,26 +30,23 @@ ___________________________________________________________
 7)  [gps](https://github.com/lcrestini/yarp/wiki/GPS)
 8)  [battery](https://github.com/lcrestini/yarp/wiki/AutoDocking)
 9)  [charge manager](https://github.com/lcrestini/yarp/wiki/AutoDocking)
-10) [microcontroller](https://github.com/lcrestini/yarp/wiki/Microcontroller)
-11) [microprocessor](https://github.com/lcrestini/yarp/wiki/Microprocessors)
-12) [radio controller](https://github.com/lcrestini/yarp/wiki/RC)
-13) [compass](https://github.com/lcrestini/yarp/wiki/compass)
-13) specific task actuator
+10) [radio controller](https://github.com/lcrestini/yarp/wiki/RC)
+11) [compass](https://github.com/lcrestini/yarp/wiki/compass)
+12) specific task actuator
 
 
 
 ### Installation:
 
-* Arduino
-* Raspberry pi
+* [Microcontroller](https://github.com/lcrestini/yarp/wiki/Microcontroller)
+* [Microprocessor](https://github.com/lcrestini/yarp/wiki/Microprocessors)
 * ROS
-* Software
 
 
 # TODO
 
 - [x] create github_______________ 27th September 2018
-- [ ] [design the architecture](https://github.com/lcrestini/yarp/wiki/Architecture)
+- [x] [design the architecture](https://github.com/lcrestini/yarp/wiki/Architecture)_____ 23rd October 2018
 - [ ] [dev environment](https://github.com/lcrestini/yarp/wiki/devenv)
 - [ ] [ROS](https://github.com/lcrestini/yarp/wiki/ROS)
 - [ ] motor
