@@ -16,6 +16,18 @@ The cost of this approach is the knowledge and the benefit is a clean building b
 
    ### [ROS Kinetic on Rasbpian](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
 
+_**Install editor and change hostname**_
+
+sudo apt-get install vim
+sudo hostname rpi
+
+**fix the hosts file**
+[[ -e /etc/hosts ]] && sudo mv /etc/hosts /etc/hosts.bak
+echo "127.0.0.1  localhost" | sudo tee /etc/hosts
+echo "127.0.1.1  $(</etc/hostname)" | sudo tee -a /etc/hosts
+
+
+
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-
 latest.list'
 
@@ -65,10 +77,8 @@ export | grep ROS
 
 sudo raspi-config
 
-### Install editor
 
-sudo apt-get install vim
-sudo hostname rpi
+
 
 - [ROS configuration]
 
