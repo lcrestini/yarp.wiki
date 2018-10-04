@@ -27,7 +27,7 @@ _**on both**_
  - [Rosserial](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
 ***
 ### Other installations
- - [Ubuntu MATE 16.04 for ARMv7](https://www.raspberrypi.org/downloads/) "Third Party Operating System Images" section ( if it works on your pi) 
+ - [Ubuntu MATE 16.04 for ARMv7](https://www.raspberrypi.org/downloads/) ( if it works on your pi ) 
 
 ### Pre built linux/ROS kinetic images
  - [rosberrypi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
