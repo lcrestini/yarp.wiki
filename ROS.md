@@ -10,7 +10,7 @@ The cost of this approach is the knowledge and the benefit is a clean building b
 
 ## - ROS installation
 
-### [Ros recommended install for rpi 3](https://answers.ros.org/question/292453/recommended-install-for-embedded-raspberry-pi-3-with-minimal-os/)
+### [Ros recommended install for rpi 3: ubuntu mate](https://answers.ros.org/question/292453/recommended-install-for-embedded-raspberry-pi-3-with-minimal-os/)
    
 ### [ROS kinetic on ubuntu](http://wiki.ros.org/kinetic/Installation/Ubuntu) 
 
