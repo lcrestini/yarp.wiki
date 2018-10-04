@@ -30,7 +30,7 @@ _**on both**_
 
 ## [Pre defined linux images with ROS kinetic](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
 
-## Install rasbpian and install ROS kinetic on it
+## Install rasbpian and install ROS kinetic
 
 [1) introrobotics.com](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
 
