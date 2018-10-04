@@ -12,9 +12,16 @@ The cost of this approach is the knowledge and the benefit is a clean building b
 
 - ## [ROS installation]
 
+   ### [Ros recommended install for Rpi3](https://answers.ros.org/question/292453/recommended-install-for-embedded-raspberry-pi-3-with-minimal-os/)
+   
    ### [ROS Kinetic on Ubuntu](http://wiki.ros.org/kinetic/Installation/Ubuntu) 
 
-   ### [ROS Kinetic on Rasbpian](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
+   ### ROS Kinetic on Rasbpian
+
+[        1) wiky.ros.org way](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi#Prerequisites)
+
+
+[        2) introrobotics.com way](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
 
 _**Install editor and change hostname**_
 
