@@ -16,14 +16,16 @@ After some tests, to set up a production/development ROS env. my chosen configur
 
 _**on the rpi**_
  - [Ubuntu MATE 16.04 for ARMv7](https://www.raspberrypi.org/downloads/) "Third Party Operating System Images" section
- - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
- - Arduino: sudo apt-get arduino
 
 _**on the virtual box**_
  - [Ubuntu MATE 16.04 64 bit](https://ubuntu-mate.org/download/)
+
+_**on both**_
  - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
  - Arduino: sudo apt-get arduino
+ - [Rosserial](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
 ***
+
 ### Other possible installations
 
 ## [Pre defined linux images with ROS kinetic](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
