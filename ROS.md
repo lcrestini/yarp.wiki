@@ -12,7 +12,7 @@ The cost of this approach is the knowledge, and the benefit is a clean building 
 ***
 ### My Ros install for rpi 3
 
-After some tests, to set up a production/development environment for ROS robot, my chosen configuration is:
+After some tests, to set up a production/development ROS env. my chosen configuration is:
 
 _**on the rpi**_
  - [Ubuntu MATE 16.04 for ARMv7 computers](https://www.raspberrypi.org/downloads/) at the "Third Party Operating System Images" section
