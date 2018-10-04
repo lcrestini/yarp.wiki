@@ -14,7 +14,7 @@ The cost of this approach is the knowledge and the benefit is a clean building b
 
 After a number of test, in order to develop ROS robot, my choosen configuration is:
 
-__**on the rpi**__
+_**on the rpi**_
 
 
  - [Ubuntu MATE 16.04 for ARMv7 computers](https://www.raspberrypi.org/downloads/) at the "Third Party Operating System Images" section
@@ -26,10 +26,7 @@ _**on the virtual box**_
  - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
 ***
-
 ### [ROS kinetic on raspberry pi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
-***
-### [ROS kinetic on ubuntu](http://wiki.ros.org/kinetic/Installation/Ubuntu) 
 ***
 ### ROS kinetic on rasbpian
 
