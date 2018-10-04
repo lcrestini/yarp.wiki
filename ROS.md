@@ -15,29 +15,29 @@ The cost of this approach is the knowledge, and the benefit is a clean building 
 After some tests, to set up a production/development environment for ROS robot, my chosen configuration is:
 
 _**on the rpi**_
-
-
  - [Ubuntu MATE 16.04 for ARMv7 computers](https://www.raspberrypi.org/downloads/) at the "Third Party Operating System Images" section
  - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
 _**on the virtual box**_
-
  - [Ubuntu MATE 16.04 64 bit](https://ubuntu-mate.org/download/)
  - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
 ***
 ### Other possible installation
 
-## [ROS kinetic on raspberry pi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
-## ROS kinetic on rasbpian
+_**on the rpi**_
+## [Pre defined linux images with ROS kinetic](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
 
-[1) wiky.ros.org way](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi#Prerequisites)
+_**on the rpi**_
+## Install rasbpian and install ROS kinetic on it
 
-[2) introrobotics.com way](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
+[1) introrobotics.com](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
 
 - [script](https://github.com/lcrestini/yarp/blob/master/script/ros_install_on_rasbpian.py)
+
+[2) wiky.ros.org](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi#Prerequisites)
 
 ***
 ## - ROS configuration
 
-TBC__
+TBC
