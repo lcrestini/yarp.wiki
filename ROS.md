@@ -26,16 +26,15 @@ _**on both**_
  - [Rosserial](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
 ***
 
-### Other possible installations
+### Other installations
 
-## [Pre defined linux images with ROS kinetic](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
+### Pre built linux/ROS kinetic images
+ - [rosberrypi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
 
-## Install rasbpian and install ROS kinetic
+### Rasbpian and ROS kinetic
 
-[1) introrobotics.com](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
+ - option 1: [introrobotics.com](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/) [script](https://github.com/lcrestini/yarp/blob/master/script/ros_install_on_rasbpian.py)
 
-- [script](https://github.com/lcrestini/yarp/blob/master/script/ros_install_on_rasbpian.py)
-
-[2) wiki.ros.org](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi#Prerequisites)
+ - option 2 [wiki.ros.org](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi#Prerequisites)
 
 ***
