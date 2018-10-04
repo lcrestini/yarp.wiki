@@ -6,7 +6,7 @@ Software projects are subject to the change in the underlying software technolog
 These rationales brought me to study and use ROS the robot operating system. ROS provides a way to separate code and a logical mean to exchange information, and it does it at a good abstraction level.
 There is a community working on it and using it, ad it looks a defacto standard in robotics, providing libraries, tools and lots of knowledge made available by the community itself.
 
-The cost of this approach is the knowledge, and the benefit is a clean building block approach.
+The cost of this approach is the learning curve to get needed knowledge, and the benefits are a clean design approach and a simple, documented, scalable, reusable, product.
 
 ## - ROS installation
 ***
