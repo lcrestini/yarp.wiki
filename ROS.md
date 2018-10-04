@@ -16,7 +16,7 @@ My ideal setup, for the dev-prod environment, would have been, the one with Ubun
 After some tests, the configuration for the production/development ROS environment I chose is:
 
 _**on the rpi**_
- - a Pre built linux/ROS kinetic image: [rosberrypi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
+ - a [pre built](https://downloads.ubiquityrobotics.com/) linux/ROS kinetic image: [rosberrypi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
 
 _**on the virtual box**_
  - [Ubuntu MATE 16.04 64 bit](https://ubuntu-mate.org/download/)
