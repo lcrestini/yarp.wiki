@@ -20,9 +20,9 @@ _**on the rpi**_
 
 _**on the virtual box**_
  - [Ubuntu MATE 16.04 64 bit](https://ubuntu-mate.org/download/)
+ - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
 _**on both**_
- - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
  - Arduino: sudo apt-get arduino
  - [Rosserial](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
 ***
