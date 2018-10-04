@@ -9,11 +9,28 @@ There is a community working on it and using it, ad it looks a defacto standard 
 The cost of this approach is the knowledge and the benefit is a clean building block approach.
 
 ## - ROS installation
+***
+### [My Ros install for rpi 3]()
 
-### [Ros recommended install for rpi 3: ubuntu mate](https://answers.ros.org/question/292453/recommended-install-for-embedded-raspberry-pi-3-with-minimal-os/)
-   
+After a number of test, in order to develop ROS robot, my choosen configuration is:
+
+__**on the rpi**__
+
+
+ - [Ubuntu MATE 16.04 for ARMv7 computers](https://www.raspberrypi.org/downloads/) at the "Third Party Operating System Images" section
+ - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+
+_**on the virtual box**_
+
+ - [Ubuntu MATE 16.04 64 bit](https://ubuntu-mate.org/download/)
+ - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+
+***
+
+### [ROS kinetic on raspberry pi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
+***
 ### [ROS kinetic on ubuntu](http://wiki.ros.org/kinetic/Installation/Ubuntu) 
-
+***
 ### ROS kinetic on rasbpian
 
 [1) wiky.ros.org way](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi#Prerequisites)
@@ -21,7 +38,7 @@ The cost of this approach is the knowledge and the benefit is a clean building b
 [2) introrobotics.com way](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
 
 - [script](https://github.com/lcrestini/yarp/blob/master/script/ros_install_on_rasbpian.py)
-
+***
 ## - ROS configuration
 
-TBC
+TBC__
