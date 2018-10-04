@@ -12,10 +12,11 @@ The cost of this approach is the learning curve to get needed knowledge, and the
 ***
 ### My Ros install for rpi 3
 
-After some tests, to set up a production/development ROS env. my chosen configuration is:
+My ideal setup, for the dev-prod environment, would have been, the one with Ubuntu Mate on both the RPI and VM, but having had a weird rainbow colour problem after installing Ubuntu Mate, I verified the existence some documented issues affecting the Ubuntu mate image on the RPI.
+After some tests, the configuration for the production/development ROS environment I chose is:
 
 _**on the rpi**_
- - [Ubuntu MATE 16.04 for ARMv7](https://www.raspberrypi.org/downloads/) "Third Party Operating System Images" section
+ - a Pre built linux/ROS kinetic image: [rosberrypi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
 
 _**on the virtual box**_
  - [Ubuntu MATE 16.04 64 bit](https://ubuntu-mate.org/download/)
@@ -25,8 +26,8 @@ _**on both**_
  - Arduino: sudo apt-get arduino
  - [Rosserial](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
 ***
-
 ### Other installations
+ - [Ubuntu MATE 16.04 for ARMv7](https://www.raspberrypi.org/downloads/) "Third Party Operating System Images" section ( if it works on your pi) 
 
 ### Pre built linux/ROS kinetic images
  - [rosberrypi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
