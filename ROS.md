@@ -26,15 +26,17 @@ _**on the virtual box**_
  - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
 ***
-### [ROS kinetic on raspberry pi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
-***
-### ROS kinetic on rasbpian
+### Other possible installation
+
+## [ROS kinetic on raspberry pi](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
+## ROS kinetic on rasbpian
 
 [1) wiky.ros.org way](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi#Prerequisites)
 
 [2) introrobotics.com way](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
 
 - [script](https://github.com/lcrestini/yarp/blob/master/script/ros_install_on_rasbpian.py)
+
 ***
 ## - ROS configuration
 
