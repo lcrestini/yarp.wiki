@@ -15,13 +15,14 @@ The cost of this approach is the knowledge, and the benefit is a clean building 
 After some tests, to set up a production/development ROS env. my chosen configuration is:
 
 _**on the rpi**_
- - [Ubuntu MATE 16.04 for ARMv7 computers](https://www.raspberrypi.org/downloads/) at the "Third Party Operating System Images" section
+ - [Ubuntu MATE 16.04 for ARMv7](https://www.raspberrypi.org/downloads/) "Third Party Operating System Images" section
  - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+ - Arduino: sudo apt-get arduino
 
 _**on the virtual box**_
  - [Ubuntu MATE 16.04 64 bit](https://ubuntu-mate.org/download/)
  - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
-
+ - Arduino: sudo apt-get arduino
 ***
 ### Other possible installations
 
@@ -36,6 +37,3 @@ _**on the virtual box**_
 [2) wiki.ros.org](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi#Prerequisites)
 
 ***
-## - ROS configuration
-
-TBC
