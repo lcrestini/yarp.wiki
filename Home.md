@@ -45,27 +45,48 @@ the project has started the 24th of september 2018.
 it is organised in waves each one has around 15 days duration
 
 # TODO
-- [x] [create github](https://github.com/lcrestini/yarp)_______________ 27th September 2018
-Wave 1 __________________________________________due end September '18_________________
-- [x] [design the architecture](https://github.com/lcrestini/yarp/wiki/Architecture)_____ 29th September 2018
-- [x] [dev environment](https://github.com/lcrestini/yarp/wiki/devenv)____________ 3rd October____  2018
-- [X] [ROS](https://github.com/lcrestini/yarp/wiki/ROS)_________________________ 5th October____  2018
-Wave 2 __________________________________________due mid October '18_________________
-- [ ] motor
-- [ ] proximity sensors
-- [ ] obstacle avoidance
-- [ ] RC
-- [ ] charge manager
-Wave 3 __________________________________________due end October '18_________________
-- [ ] lidar
-Wave 4 __________________________________________due mid November '18_________________
-- [ ] obstacle avoidance
-Wave 5 __________________________________________due end November '18_________________
-- [ ] camera
-Wave 6 __________________________________________due mid Dicember '18_________________
-- [ ] SLAM
-Wave 7 __________________________________________due end Dicember '18_________________
-- [ ] action planning
-Wave 8 __________________________________________due mid January '19_________________
-- [ ] specific task training
-Wave 9 __________________________________________due end January '19_________________
+Wave 1 due end September '18
+____________________________________________________________________________________
+- [x] [create github](https://github.com/lcrestini/yarp)_______________closed 27th Sep
+
+Wave 2 due mid October '18
+____________________________________________________________________________________
+- [x] [design the architecture](https://github.com/lcrestini/yarp/wiki/Architecture)_____ closed 29th Sep
+- [x] [dev environment](https://github.com/lcrestini/yarp/wiki/devenv)____________closed 3rd Oct
+- [X] [ROS](https://github.com/lcrestini/yarp/wiki/ROS)_________________________ closed 5th Oct
+
+Wave 2 due mid October '18
+____________________________________________________________________________________
+
+- [ ] motor________________________
+- [ ] proximity sensors____________
+- [ ] obstacle avoidance___________
+- [ ] RC___________________________
+- [ ] charge manager_______________
+
+Wave 3 due end October '18
+____________________________________________________________________________________
+- [ ] lidar________________________
+
+Wave 4 due mid November '18
+____________________________________________________________________________________
+- [ ] obstacle avoidance___________
+
+Wave 5 due end November '18
+____________________________________________________________________________________
+- [ ] camera_______________________
+
+Wave 6 due mid Dicember '18
+____________________________________________________________________________________
+- [ ] SLAM_________________________
+
+Wave 7 due end Dicember '18
+____________________________________________________________________________________
+- [ ] action planning______________
+
+Wave 8 due mid January '19
+____________________________________________________________________________________
+- [ ] specific task training_______
+
+Wave 9 due end January '19
+____________________________________________________________________________________
