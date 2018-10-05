@@ -42,7 +42,7 @@ ___________________________________________________________
 
 # Roadmap
 the project has started the 24th of september 2018.
-it is organised in waves each one has around 15 days duration
+it is organised in "waves", each one has around 15 days duration
 
 # TODO
 _**Wave 1**_ due end September '18
