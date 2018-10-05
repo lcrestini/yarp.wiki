@@ -1,28 +1,18 @@
 Welcome to the yarp wiki!
 
 # Yarp 
-### Yet another ROS rover project
+Yet another ROS rover project
 
-#### Yarp is an open-source project aimed to design a rover:
-- simple
-- documented
-- scalable
-- reusable
-- hardware independent 
-- ROS based
-- intelligent
-- useful to the community
-- able to be used in real application
+# [Manifesto](https://github.com/lcrestini/yarp/wiki/Yarp Manifesto)
+
+# [Hardware](https://github.com/lcrestini/yarp/wiki/Yarp Hardware)
+
+# [Installation](https://github.com/lcrestini/yarp/wiki/Installation)
 
 ___________________________________________________________
 
 
 
-### Installation:
-
-* [Microcontroller](https://github.com/lcrestini/yarp/wiki/Microcontroller)
-* [Microprocessor](https://github.com/lcrestini/yarp/wiki/Microprocessors)
-* [ROS](https://github.com/lcrestini/yarp/wiki/ros)
 
 # Roadmap
 the project has started the 24th of september 2018.
