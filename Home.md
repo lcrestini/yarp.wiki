@@ -4,11 +4,11 @@ Welcome to the yarp wiki!
 
 Yet another ROS rover project
 
-### - [Manifesto](https://github.com/lcrestini/yarp/wiki/Yarp-Manifesto)
+ - [Manifesto](https://github.com/lcrestini/yarp/wiki/Yarp-Manifesto)
 
-### - [Hardware](https://github.com/lcrestini/yarp/wiki/Yarp-Hardware)
+ - [Hardware](https://github.com/lcrestini/yarp/wiki/Yarp-Hardware)
 
-### - [Installation](https://github.com/lcrestini/yarp/wiki/Installation)
+ - [Installation](https://github.com/lcrestini/yarp/wiki/Installation)
 
 ___________________________________________________________
 
@@ -19,7 +19,6 @@ ___________________________________________________________
 the project has started the 24th of september 2018.
 it is organised in "waves", each one has around 15 days duration
 
-# TODO
 _**Wave 1**_ due end September '18
 ____________________________________________________________________________________
 - [x] [create github](https://github.com/lcrestini/yarp)_______________closed 27th Sep
