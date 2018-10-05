@@ -4,9 +4,9 @@ Welcome to the yarp wiki!
 
 Yet another ROS rover project
 
-### - [Manifesto]((https://github.com/lcrestini/yarp/wiki/Yarp Manifesto))
+### - [Manifesto](https://github.com/lcrestini/yarp/wiki/Yarp-Manifesto)
 
-### - [Hardware](https://github.com/lcrestini/yarp/wiki/Yarp Hardware)
+### - [Hardware](https://github.com/lcrestini/yarp/wiki/Yarp-Hardware)
 
 ### - [Installation](https://github.com/lcrestini/yarp/wiki/Installation)
 
