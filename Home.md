@@ -6,7 +6,7 @@ Yet another ROS rover project
 
  - [Manifesto](https://github.com/lcrestini/yarp/wiki/Yarp-Manifesto)
 
- - [Hardware](https://github.com/lcrestini/yarp/wiki/Yarp-Hardware)
+ - [Hardware](https://github.com/lcrestini/yarp/wiki/Hardware-List)
 
  - [Installation](https://github.com/lcrestini/yarp/wiki/Installation)
 
