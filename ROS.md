@@ -23,7 +23,7 @@ _**on the virtual box**_
  - [Ros Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
 _**on both**_
- - Arduino: sudo apt-get arduino
+ - [Arduino 1.8.7](https://www.arduino.cc/en/Main/Software)
  - [Rosserial](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
 ***
 ### Other installations
