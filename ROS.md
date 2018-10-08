@@ -10,9 +10,9 @@ The cost of this approach is the learning curve to get needed knowledge, and the
 
 ## - ROS installation
 ***
-### My Ros install for rpi 3
+### My Ros install for rpi 3 B+
 
-My ideal setup, for the dev-prod environment, would have been, the one with Ubuntu Mate on both the RPI and VM, but having had a weird rainbow colour problem after installing Ubuntu Mate, I verified the existence some documented issues affecting the Ubuntu mate image on the RPI.
+My ideal setup, for the dev-prod environment, would have been, the one with Ubuntu Core on both the RPI and VM, but as the pi3B+ is pretty young, it is not yet convenient to install it. I will retry later once the new images will be updated.
 After some tests, the configuration for the production/development ROS environment I chose is:
 
 _**on the rpi**_
