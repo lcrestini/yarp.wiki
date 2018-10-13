@@ -62,6 +62,6 @@ _**Wave 8**_ due mid January '19
 
 - [ ] action planning______________
 ____________________________________________________________________________________
-_**Wave 8**_ due end January '19
+_**Wave 9**_ due end January '19
 
 - [ ] specific task training_______
