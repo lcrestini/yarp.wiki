@@ -6,3 +6,7 @@
 
 
 [ROS resources](wiki.ros.org/rplidar)
+
+https://github.com/Slamtec/rplidar_ros/blob/master/README.md
+
+https://github.com/robopeak/rplidar_ros/wiki
