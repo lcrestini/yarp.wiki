@@ -22,7 +22,8 @@ The frame is waterproof, and wires go through holes filled with silicon and wate
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/frame.jpg?raw=true)
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/frame_motor.jpg?raw=true)
 
-The box was a wine box (an excellent one :) and it has a hinge on the long side, useful to mount and dismount the robot circuitry
+The circuitry box was a wine box (an excellent one :) and it has a hinge on the long side, useful to prototype the robot circuitry itself.
 
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/box.jpg?raw=true)
 
+The circuitry box is connected to the frame using an adhesive velcro.
