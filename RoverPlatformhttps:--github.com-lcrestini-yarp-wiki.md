@@ -12,7 +12,7 @@ the first platform will be the low-cost prototyping platform
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/dagu%20rover%205_2.jpg?raw=true)
 
 ### Second Platform
-the second platform is a handmade one.
+the second platform is an handmade one.
 
 The frame is made by a plug-in pipe structure hosting motors and sustaining a box.
 
