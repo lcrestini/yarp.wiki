@@ -3,9 +3,9 @@
 There will be at least 2 Rover platform.
 
 ### First Platform
-the first platform will be the low cost prototiping platform
+the first platform will be the low-cost prototyping platform
 
-- Dogu rover 5 platform with 4 motors and 4 encoders
+- Dogu rover 5 platform with four motors and four encoders
 
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/dagu%20rover%205.jpg?raw=true)
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/dagu%20rover%205_1.jpg?raw=true)
@@ -15,6 +15,9 @@ the first platform will be the low cost prototiping platform
 the second platform is a handmade one.
 
 The frame is made by a plug-in pipe structure hosting motors and sustaining a box.
+
+The frame is waterproof, and wires go through holes filled with silicon and waterproof connectors, to the box.
+ 
 
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/frame.jpg?raw=true)
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/frame_motor.jpg?raw=true)
