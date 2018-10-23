@@ -15,7 +15,7 @@ the first platform will be the low-cost prototyping platform
 the second platform is an handmade one.
 
 The frame is made by a plug-in pipe structure hosting motors and sustaining a box.
-
+The motor's gearbox fits perfectly with the pipe's seal.
 The frame is waterproof, and wires go through holes filled with silicon and waterproof connectors, to the box.
  
 
