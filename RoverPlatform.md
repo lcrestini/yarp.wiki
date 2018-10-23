@@ -12,6 +12,17 @@ the first platform will be the low cost prototiping platform
 ![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/dagu%20rover%205_2.jpg?raw=true)
 
 ### Second Platform
-the second platform will be a more task specific custom platform
+the second platform is a handmade one.
+
+The frame is made by a plug-in pipe structure hosting motors and sustaining a box.
+
+![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/frame.jpg?raw=true)
+![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/frame_motor.jpg?raw=true)
+
+The box was a wine box (an excellent wine:) and it has a hinge on the long side, useful to mount and dismount the robot circuitry
+
+![1](https://github.com/lcrestini/yarp/blob/master/images/hardware/box.jpg?raw=true)
+
+where it is installed a more task specific custom platform
 
 - TBD
