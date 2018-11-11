@@ -36,9 +36,9 @@ ________________________________________________________________________________
 
 _**Wave 3**_ due mid October '18
 
-- [x] motor________________________
+- [x] motor(https://github.com/lcrestini/yarp/wiki/Motor)________________________closed 11th Nov
 - [ ] proximity sensors____________
-- [x] RC____________________________
+- [x] RC(https://github.com/lcrestini/yarp/wiki/RC)____________________________closed 11th Nov
 
 ____________________________________________________________________________________
 _**Wave 4**_ due mid November '18
