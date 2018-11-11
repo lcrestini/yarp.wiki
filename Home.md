@@ -29,16 +29,16 @@ _**Wave 2**_ due mid October '18
 
 - [x] [design the architecture](https://github.com/lcrestini/yarp/wiki/Architecture)_____ closed 29th Sep
 - [x] [dev environment](https://github.com/lcrestini/yarp/wiki/devenv)____________closed 3rd Oct
-- [X] [ROS](https://github.com/lcrestini/yarp/wiki/ROS)_________________________ closed 5th Oct
+- [x] [ROS](https://github.com/lcrestini/yarp/wiki/ROS)_________________________ closed 5th Oct
 
 
 ____________________________________________________________________________________
 
 _**Wave 3**_ due mid October '18
 
-- [ ] motor________________________
+- [x] motor________________________
 - [ ] proximity sensors____________
-- [ ] RC____________________________
+- [x] RC____________________________
 
 ____________________________________________________________________________________
 _**Wave 4**_ due mid November '18
